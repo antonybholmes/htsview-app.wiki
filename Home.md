@@ -1,10 +1,4 @@
-# HTSView
-
 HTSView is a tool for visualizing high throughput sequencing data.
-
-## Table Of Contents
-
-[TOC]
 
 ## Screenshots
 
